@@ -291,12 +291,11 @@ st.markdown(f"""
     <div class="hero-photo" style="background-image: url('data:image/png;base64,{img_b64}');"></div>
     <div>
         <h1 class="hero-name">Mackenzie Haller</h1>
-        <p class="hero-title">Health Data Scientist &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; R &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; AI</p>
+        <p class="hero-title">Data &amp; Analytics Professional &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; Machine Learning &amp; AI</p>
         <p class="hero-bio">
-            Health data scientist with a Master of Health Data Science (Honors) from UNSW and 6+ years
-            of experience across public health, tech, and utilities. Currently at Royal Life Saving Society,
-            designing data pipelines, reproducible analytics, and public-facing dashboards.
-            Focused on translating complex health datasets into evidence-based insights for clinical and policy stakeholders.
+            Health data and analytics specialist with 6+ years of experience across healthcare, public health, tech, and utilities.
+            Currently at Royal Life Saving Society, leading end-to-end analytics, automated data pipelines, and public-facing dashboards.
+            Passionate about turning complex, real-world health data into evidence-based insights for clinical, research, and policy stakeholders.
         </p>
         <a href="https://github.com/mackenziehaller" target="_blank" class="hero-btn hero-btn-dark">GitHub</a>
         <a href="https://www.linkedin.com/in/mackenzie-haller-18aa88bb/" target="_blank" class="hero-btn hero-btn-blue">LinkedIn</a>
@@ -538,66 +537,84 @@ elif st.session_state["active_tab"] == "Resume":
 
     st.markdown("---")
     st.markdown("### Profile")
-    st.markdown("Health data scientist with 6+ years of experience in public health, tech, and utilities. Focused on translating complex datasets into evidence-based insights for clinical, operational, and policy stakeholders.")
+    st.markdown("Health data and analytics specialist with experience across strategy, analytics, and technology in healthcare and public health settings. Proven ability to turn complex, real-world patient data into actionable insights that inform research, policy, and operational decisions. Experienced in end-to-end analytics including study design, statistical analysis, predictive modeling, and visualization. Skilled in framing ambiguous research questions, defining hypotheses, and developing reproducible analytical pipelines. Passionate about improving health outcomes through data-driven solutions and collaboration with clinical and research teams.")
 
     st.markdown("---")
     st.markdown("### Experience")
-    st.markdown("**Data Science Officer** · Royal Life Saving Society Australia · *Sep 2024 to Present*")
+
+    st.markdown("**Data Science Officer** · Royal Life Saving Society · *Sep 2024 – Present*")
     st.markdown("""
-- Research and data analysis for national public health programs.
-- Data cleaning, validation, and QA across large, multi-source public health datasets.
-- Designed SQL Server database and maintained Azure data pipelines.
-- Developed R Shiny & Python tools for real-time reporting and data collection.
-- Created GIS-based tools and reproducible reports for national publications.
-- Built data collection pipeline using LLMs.
+- Lead end-to-end analytics across multiple public health projects, translating complex drowning and population data into actionable policy and prevention insights.
+- Design and implement automated data workflows, improving reporting efficiency by 30% and ensuring reproducibility.
+- Build and maintain SQL databases and Azure data pipelines, improving data reliability and accessibility across teams.
+- Develop machine learning-driven data collection processes, increasing data accuracy by 20% and eliminating manual collection efforts.
+- Create dashboards and reporting tools (Power BI, R Shiny, Python) to support internal decision-making and external stakeholder communication.
+- Conduct data cleaning, validation, and integration across large, multi-source datasets to ensure analytical quality.
+- Partner with research and policy teams to define study hypotheses, design analysis, and interpret results.
+- Communicate findings to executives, media, and public stakeholders, influencing public health initiatives.
+- Train team members in SQL and R, improving data literacy and analytical capabilities across the organization.
 """)
-    st.markdown("**Data / Business Analyst** · ASML · *Nov 2022 to Jan 2024*")
+
+    st.markdown("**Data / Business Analyst** · ASML · *Nov 2022 – Jan 2024*")
     st.markdown("""
-- Designed interactive dashboards integrating multiple complex data sources for cost analytics.
-- Analyzed demand, cost, and forecast trends for operational and financial planning.
-- Presented weekly and quarterly reports to senior leadership and executive stakeholders.
+- Translated demand, cost, and forecast data into actionable insights to guide strategic planning and operational decisions.
+- Developed interactive dashboards (Power BI, Spotfire) integrating complex datasets to monitor performance and resource utilization.
+- Delivered recurring executive reports, presenting analysis in clear, decision-ready formats.
+- Identified cost-saving opportunities and improved operational efficiency through data-driven recommendations.
 """)
-    st.markdown("**Engineering / Data Analyst** · San Diego Gas & Electric (SDG&E) · *Mar 2020 to Nov 2022*")
+
+    st.markdown("**Engineering / Data Analyst** · San Diego Gas & Electric (SDG&E) · *Mar 2020 – Nov 2022*")
     st.markdown("""
-- Analyzed large-scale operational datasets for regulatory reporting and data quality.
-- Authored daily operational reports for timely and accurate communication of findings.
+- Analyzed large-scale operational datasets to support regulatory reporting and internal quality standards.
+- Authored daily operational reports, ensuring timely and accurate communication of findings.
 """)
-    st.markdown("**Quality Assurance Analyst** · Arrowhead General Insurance · *Aug 2019 to Mar 2020*")
-    st.markdown("- Designed and executed QA strategies for enterprise applications.")
+
+    st.markdown("**Data Engineer / QA** *(Part-time)* · GoodMonth Labs · *Jan 2022 – Jun 2022*")
+    st.markdown("""
+- Developed an NLP-based machine learning model for consumer messaging data, supporting product insights and automation.
+""")
+
+    st.markdown("**Quality Assurance Analyst** · Arrowhead General Insurance · *Aug 2019 – Mar 2020*")
+    st.markdown("""
+- Designed and executed QA strategies for enterprise applications, improving release quality.
+""")
 
     st.markdown("---")
     st.markdown("### Education")
     st.markdown("""
-**Master of Health Data Science (Honors)** · University of New South Wales (UNSW) · *Feb 2024*
+**Master of Health Data Science (Honors)** · University of New South Wales (UNSW) · *Graduated Sep 2025*
+Focus: Statistical modeling, machine learning, and patient journey analysis using real-world healthcare data (EHR, ICD codes)
 
-**B.S. Applied Mathematics, Minor Economics** · California Polytechnic State University, San Luis Obispo · *Sep 2015*
+**B.S. Applied Mathematics, Minor Economics** · California Polytechnic State University, San Luis Obispo · *Graduated Jun 2019*
 """)
+
     st.markdown("---")
     st.markdown("### Technical Skills")
     st.markdown("""
 | Area | Skills |
 |---|---|
-| Programming | Python, R (Shiny, dplyr, Quarto), SQL, SAS, Excel (VBA) |
-| Visualization | Power BI (DAX), Spotfire, Plotly, ggplot2, matplotlib, Streamlit |
-| ML & AI | Regression, classification, survival analysis, LLMs, RAG, LoRA, NLP |
-| Infrastructure | SQL Server, Azure, Docker, Git/GitHub, Kafka, ETL pipelines |
-| GIS / Spatial | R (sf, leaflet, ggmap) |
-| Healthcare | Population health, clinical metrics, EHR analysis, reproducible reporting |
+| Programming & Data Analysis | SQL, Python, R, SAS, Excel; healthcare analytics; EHR and ICD-coded data |
+| Data Visualization | Power BI (DAX), Tableau, Spotfire, R Shiny, Plotly, Streamlit |
+| Analytics & Modeling | Machine learning, regression/classification, clustering, predictive modeling, KPI development, cost analysis |
+| Data Engineering & Automation | ETL pipelines, database design, Azure workflows, Git, workflow automation, AI-assisted analytics |
+| Communication | Executive reporting, stakeholder engagement, translating data into actionable insights, cross-functional collaboration |
 """)
+
     st.markdown("---")
     st.markdown("### Projects")
     st.markdown("""
-**Thesis: ML Classification of Drowning-Vulnerable Communities** *(in publication)*
-Supervised ML models on national drowning data to classify at-risk communities and inform prevention policy.
+**Thesis: A Machine Learning Approach to Classifying Australian Communities Vulnerable to Drowning** *(Jan 2025 – Sep 2025, in publication)*
+- Built predictive models using national public health datasets (50k+ records) to identify high-risk populations and inform prevention strategies.
+- Developed reproducible analytics pipelines and dashboards to support decision-making and resource allocation.
 
-**EHR Clinical Data Analysis** · MIMIC Dataset
-Blood pressure pattern analysis with Kafka streaming pipeline for real-time EHR ingestion.
-
-**Resident Scheduling Program** · R Shiny
-Automated scheduling tool for dermatology residents.
+**Resident Scheduling Program** · R Shiny · *Jan 2025 – Mar 2025*
+- Developed an R Shiny application to optimize clinical scheduling across 15 residents, reducing manual effort by 50% and ensuring compliance with operational constraints and duty hour regulations.
 
 **UNSW Data Science Datathon** · *Dec 2024*
-4-person team analyzing real-time EpiWatch epidemic data.
+- Collaborated with a 4-person team to analyze real-time EpiWatch epidemic data.
+
+**EHR Clinical Data Analysis** · MIMIC Dataset *(in progress)*
+- Blood pressure pattern analysis with Kafka streaming pipeline for real-time EHR data ingestion and processing.
 """)
 
 # ------------------------------
